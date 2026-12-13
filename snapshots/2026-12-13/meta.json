@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:40:18.899255+00:00",
+  "methodology_version": "v0.2.0",
+  "requested": 10000,
+  "scored": 9976,
+  "errors": 6,
+  "grade_distribution": {
+    "A": 700,
+    "C": 348,
+    "D": 1192,
+    "F": 5786,
+    "B": 1950
+  },
+  "pct_latest_attested": 29.9,
+  "pct_single_maintainer": 51.5,
+  "sha256": {
+    "scores.json": "98a718092391f2290ea7574fe57f75cf216dd2619b3ba601bd047eb2110aef21",
+    "scores.csv": "2649e796c8d773ed67870d768b4716b07032e3c68ddac26c88f214db3054c2de"
+  }
+}
